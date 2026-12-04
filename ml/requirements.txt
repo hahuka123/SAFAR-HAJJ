@@ -1,0 +1,6 @@
+# Core ML dependencies will be pinned when ML development begins.
+# Example planned packages:
+# numpy
+# pandas
+# scikit-learn
+# python-dotenv

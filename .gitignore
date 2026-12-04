@@ -1,0 +1,95 @@
+# ==============================================================================
+# SAFAR Monorepo .gitignore
+# Protects environment variables, secrets, build artifacts, and OS/IDE files.
+# ==============================================================================
+
+# --- Environment & Secrets (NEVER commit real credentials) ---
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+service-account*.json
+*service_role*
+
+# --- OS & Editor ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.iml
+
+# --- Logs & Temp ---
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.tmp/
+temp/
+
+# --- Node / Web (apps/web) ---
+node_modules/
+apps/web/node_modules/
+apps/web/dist/
+apps/web/dist-ssr/
+apps/web/.vite/
+apps/web/.vercel/
+*.local
+*.tsbuildinfo
+
+# --- Flutter / Dart / Mobile (apps/mobile) ---
+apps/mobile/.dart_tool/
+apps/mobile/.flutter-plugins
+apps/mobile/.flutter-plugins-dependencies
+apps/mobile/.packages
+apps/mobile/build/
+apps/mobile/.fvm/
+apps/mobile/**/*.g.dart
+apps/mobile/**/*.freezed.dart
+apps/mobile/ios/Pods/
+apps/mobile/ios/.symlinks/
+apps/mobile/ios/Flutter/ephemeral/
+apps/mobile/android/.gradle/
+apps/mobile/android/local.properties
+apps/mobile/android/key.properties
+apps/mobile/android/**/GeneratedPluginRegistrant.java
+apps/mobile/macos/Flutter/ephemeral/
+apps/mobile/windows/flutter/ephemeral/
+apps/mobile/linux/flutter/ephemeral/
+coverage/
+
+# --- Supabase ---
+supabase/.branches/
+supabase/.temp/
+supabase/.env
+
+# --- Python / Machine Learning (ml) ---
+ml/__pycache__/
+ml/**/__pycache__/
+ml/*.py[cod]
+ml/.venv/
+ml/venv/
+ml/env/
+ml/.pytest_cache/
+ml/.mypy_cache/
+ml/.ruff_cache/
+ml/dist/
+ml/build/
+ml/*.egg-info/
+ml/data/raw/
+ml/data/processed/
+ml/models/*.pkl
+ml/models/*.joblib
+ml/models/*.pt
+ml/models/*.onnx
+ml/models/*.h5

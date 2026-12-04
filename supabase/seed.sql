@@ -1,0 +1,7 @@
+-- =============================================================================
+-- SAFAR Development Seed File
+-- =============================================================================
+-- Intentionally left without fake production records at the foundation stage.
+-- Add deterministic local development fixtures here (for local `supabase db reset`)
+-- once core domain tables are finalized.
+-- =============================================================================
