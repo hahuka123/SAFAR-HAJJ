@@ -26,4 +26,16 @@ enum UserRole {
   final String key;
   final String label;
   final String description;
+
+  /// Resolves a backend role string from `public.profiles.role`.
+  /// Defaults to [UserRole.jamaah] if null or unrecognized; never elevates
+  /// privileges on the client.
+  static UserRole fromKey(String? key) {
+    for (final role in UserRole.values) {
+      if (role.key == key) {
+        return role;
+      }
+    }
+    return UserRole.jamaah;
+  }
 }
